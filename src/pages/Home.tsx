@@ -58,7 +58,7 @@ const Home = () => {
               Established Excellence
             </span>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-display font-bold leading-tight mb-6">
-              Shaping Zambia’s Future <br />
+              Since 1969 <br />
               <span className="text-secondary">Through Excellence</span>
             </h1>
             <p className="text-lg md:text-xl text-gray-200 mb-10 max-w-3xl mx-auto font-light leading-relaxed">
