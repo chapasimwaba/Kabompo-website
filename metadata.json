@@ -1,0 +1,12 @@
+{
+  "name": "Kabompo Boarding Secondary School",
+  "description": "The official digital platform for Kabompo Boarding Secondary School in Zambia, showcasing academic excellence, boarding life, and online admission systems.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
